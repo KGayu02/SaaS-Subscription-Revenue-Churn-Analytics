@@ -45,12 +45,12 @@ The Tableau dashboard includes:
 
 ## Dataset
 
-Dataset: SaaS Subscriptions & Customer Churn  
-Source: Analytics Engineering  
-Version used: 1.0.0  
-License: CC BY 4.0  
+Dataset: SaaS Subscriptions & Customer Churn
+Source: Analytics Engineering
+Version used: 1.0.0
+License: CC BY 4.0
 
-Source: https://www.analyticsengineering.com/datasets/saas-subscriptions
+Source: [https://www.analyticsengineering.com/datasets/saas-subscriptions](https://www.analyticsengineering.com/datasets/saas-subscriptions)
 
 The dataset is used for educational and analytical purposes. Attribution is provided to the original dataset source.
 
@@ -62,6 +62,7 @@ The dataset is used for educational and analytical purposes. Attribution is prov
 
 ## Project Structure
 
+```text
 SaaS-Subscription-Revenue-Churn-Analytics/
 ├── 01_SQL/
 │   └── SaaS_Subscription_Analytics.sql
@@ -71,6 +72,7 @@ SaaS-Subscription-Revenue-Churn-Analytics/
 └── 03_Dataset/
     ├── Original dataset CSVs
     └── Summary CSVs used in Tableau
+```
 
 ## Author
 
