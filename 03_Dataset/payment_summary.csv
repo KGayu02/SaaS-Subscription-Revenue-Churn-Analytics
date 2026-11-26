@@ -1,0 +1,3 @@
+payment_status,payment_attempts,invoices_with_attempts,total_attempt_amount
+succeeded,80101,80101,27639401.0
+failed,7186,7186,2460624.0
